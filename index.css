@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+   background-color:#1B244A;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+h3{
+    color:white;
+    text-align: center;
+}
+.counter{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color:#F94F6D;
+    width:155px;
+    height:120px;
+    font-size:50px;
+}
+button{
+    background-color: #1B244A;
+    color:#9AABD8;
+    border: 1px solid #9AABD8;
+    width:45px;
+    height:45px;
+    border-radius:5px;
+    margin-right:5px;
+    margin-top: 15px;
+}
